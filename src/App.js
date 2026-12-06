@@ -138,7 +138,7 @@ const toggleStatus = (id) => {
     return (
       <div>
         <div style={{ display: "flex", justifyContent: "space-between" }}>
-          <div><h1 style={{ margin: 0 }}>WH IT Health Dashboard</h1><p style={{ color: "#64748B" }}>Welcome back, here is today's overview</p></div>
+          <div><h1 style={{ margin: 0 }}>AbinashOS</h1><p style={{ color: "#64748B" }}>Welcome back, here is today's overview</p></div>
           <button onClick={() => setShowAdd(true)} style={{ background: "#2563EB", color: "white", border: "none", padding: "10px 18px", borderRadius: 10 }}>+ Add Device</button>
         </div>
         {showAdd && (
