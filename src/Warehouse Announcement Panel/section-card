@@ -1,0 +1,21 @@
+<div className="section-card">
+
+<h2>📢 Announcements</h2>
+
+<ul>
+
+<li>
+VTB Training Today at 04:00 AM
+</li>
+
+<li>
+Maintenance Window Pending Approval
+</li>
+
+<li>
+Velocity Browser Monitoring Ongoing
+</li>
+
+</ul>
+
+</div>
