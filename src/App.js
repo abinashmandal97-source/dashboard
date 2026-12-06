@@ -200,7 +200,7 @@ const toggleStatus = (id) => {
             </div>
           ))}
         </div>
-        <div style={{ marginTop: "auto", background: "#1E40AF", padding: 14, borderRadius: 12, fontSize: 13 }}><b>Abinash Mandal</b><br />admin@company.com</div>
+        <div style={{ marginTop: "auto", background: "#1E40AF", padding: 14, borderRadius: 12, fontSize: 13 }}><img src="/avatar.png" style={{ width: 38, height: 38, borderRadius: "50%", objectFit: "cover", marginRight: 8, verticalAlign: "middle" }} /><b>Abinash Mandal</b><br />admin@company.com</div>
       </div>
       <div style={{ flex: 1, padding: 24 }}>{renderPage()}</div>
     </div>
